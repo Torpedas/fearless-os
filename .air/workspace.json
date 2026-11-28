@@ -1,0 +1,11 @@
+{
+  "name": "fearless-os",
+  "hackathon": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+  "category": "Category 2: League of Legends — Macro Scouting & Fearless Draft",
+  "verifyCommand": "npm run verify",
+  "dataGuardrails": {
+    "externalDataEnv": "STL_DATA_DIR",
+    "defaultExternalPath": "../stl-hackathon-2026-grid-starter",
+    "forbiddenGitExtensions": [".zst", ".jsonl", ".csv", ".parquet", ".sqlite", ".duckdb"]
+  }
+}

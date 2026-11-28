@@ -1,0 +1,25 @@
+node_modules/
+dist/
+dist-test/
+docs/*.mp4
+
+# Sky's The Limit 2026 hackathon data: licensed, must NEVER be committed
+stl-hackathon-2026-grid-starter/
+stl-grid-meta/
+meta/
+val/
+lol/
+val-ability-supplements/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+*.csv
+
+# OS / editor noise (keep curated .idea/ and .air/ project metadata!)
+.DS_Store
+Thumbs.db
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/

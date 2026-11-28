@@ -1,0 +1,30 @@
+{
+  "name": "fearless-os",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "FearlessOS — Cloud9 Kia League of Legends Fearless Draft Bo5 Simulator, Macro Scouting Workbench & GRID Analytics Pipeline",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test:types": "tsc --noEmit",
+    "test:unit": "npx esbuild src/core/draftEngine.test.ts --bundle --platform=node --format=esm --outfile=dist-test/draftEngine.test.mjs && node --test dist-test/draftEngine.test.mjs",
+    "verify": "npm run test:types && npm run test:unit && npm run build"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  }
+}
